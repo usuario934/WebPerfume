@@ -1,0 +1,13 @@
+body {
+    background: var(--color-gradient-default);
+}
+
+
+#search {
+    padding: 20px 38px;
+}
+
+#category,
+#products {
+    padding: 15px 0px;
+}

@@ -1,0 +1,30 @@
+body {
+    background: url("../sources/imgs/img_perfume_14.jpeg") no-repeat, linear-gradient(to top, #812B2B, #0F0F0F) no-repeat;
+    background-position: 50% 70%;
+    background-size: 200%;
+    position: relative;
+}
+
+body::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to top, #000, transparent 150%);
+    z-index: -1;
+}
+
+#register {
+    height: 100vh;
+    padding-top: 260px;
+    align-items: center;
+    gap: 20px;
+}
+
+h2 {
+    background: linear-gradient(to top, #92733A , #F8C363 50%, #92733A);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
